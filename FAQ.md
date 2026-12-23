@@ -26,4 +26,4 @@ That was its first name. Changing it would break existing worlds.
 Yes. It is under the [MIT License](https://github.com/Xserio617/create-copperlogic/blob/main/LICENSE).
 
 **Was it made with AI?**
-The code, the texts and the machine sounds mostly, and [the readme says so openly](https://github.com/Xserio617/create-copperlogic#why-i-made-it-and-how). All visual assets are my own work: models, textures, icons and the logo.
+Mostly, and [the readme says so openly](https://github.com/Xserio617/create-copperlogic#why-i-made-it-and-how). I redrew the item icons and many of the models myself; the logo and most block and window textures come from the AI-assisted versions.

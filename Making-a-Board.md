@@ -27,7 +27,7 @@ The tooltip of the Printed Design names the right one.
 2. Pipe Etching Acid into the second Basin and pump the Spent Acid out. When it is full of Spent Acid, it stops.
 3. Send the boards on a belt under three **Deployers**: Hand Drill, Component Kit, Soldering Iron.
 
-Tools wear out. Drill Bits refill the Hand Drill (+32 uses) and Solder refills the Soldering Iron (+16 uses).
+Tools wear out. Drill Bits refill the Hand Drill (+32 uses) and Solder refills the Soldering Iron (+16 uses). An empty Soldering Iron looks cold and has no solder on its spool.
 
 ## Acid
 

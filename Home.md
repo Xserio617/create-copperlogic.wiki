@@ -14,6 +14,7 @@ Copperlogic is an addon for [Create](https://modrinth.com/mod/create). You draw 
 | Automate without drawing circuits | [[Rule Cards]] |
 | Draw your own circuits | [[Circuit Editor]] |
 | Produce boards with machines | [[Making a Board]] |
+| Put blocks on walls and ceilings and turn them | [[Placing and Turning]] |
 | Generate power and hang wires | [[Electricity]] |
 | Write programs | [[Wrench Language]] |
 | Find out why something does not work | [[Troubleshooting]] |
@@ -27,4 +28,4 @@ Copperlogic is an addon for [Create](https://modrinth.com/mod/create). You draw 
 
 ## About this wiki
 
-It describes version 1.0.1.2. Most of the code and of these pages was written with AI, all visual assets are my own work, and [the readme says so openly](https://github.com/Xserio617/create-copperlogic#why-i-made-it-and-how). If something here is wrong, please [open an issue](https://github.com/Xserio617/create-copperlogic/issues).
+It describes version 1.0.1.5. Most of the code and of these pages was written with AI, all visual assets are my own work, and [the readme says so openly](https://github.com/Xserio617/create-copperlogic#why-i-made-it-and-how). If something here is wrong, please [open an issue](https://github.com/Xserio617/create-copperlogic/issues).

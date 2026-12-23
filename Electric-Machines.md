@@ -12,6 +12,7 @@ These are Create's machines without a shaft. Set the speed on the machine itself
 - They take AC or DC, from 40 V up. Below that they slow down, and at 20 V they stop. Above 300 V they burn.
 - They need full power only while they work.
 - Mixer, Press and Deployer need one block of space above a Basin or Depot, like Create's own machines.
+- Create's Wrench turns them, and their wires stay on: [[Placing and Turning]].
 - The Hydraulic Press is made with a bucket of **Molten Rosin**: stir 4 Rosin Flux in a heated Basin.
 
 See [[Electricity]] for how to feed them.

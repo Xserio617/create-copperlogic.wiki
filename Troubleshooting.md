@@ -37,6 +37,8 @@ Look at it through Engineer's Goggles and compare:
 
 - **The Press or Mixer does nothing:** there must be exactly one block of space between it and the Basin.
 - **Etching stops:** the Basin is full of Spent Acid. Pump it out.
+- **A block faces the wrong way:** turn it with Create's Wrench, or hold Ctrl while placing it. See [[Placing and Turning]].
+- **The Wrench does not open a window:** it only turns blocks. Use empty hands.
 - **The acid recipe does not start:** the Basin needs a lit Blaze Burner below it.
 
 Still stuck? [Open an issue](https://github.com/Xserio617/create-copperlogic/issues) with your version, your other mods and what you did.

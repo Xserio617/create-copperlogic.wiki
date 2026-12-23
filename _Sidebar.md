@@ -5,6 +5,7 @@
 - [[Rule Cards]]
 - [[Making a Board]]
 - [[Ready Boards]]
+- [[Placing and Turning]]
 
 **Circuits**
 

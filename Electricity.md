@@ -8,7 +8,7 @@
 4. Hang one from the low terminals of the Rectifier to a **Workshop Battery**.
 5. Hang one from the battery to a **Workshop Bulb**.
 
-Everything electric has a red + and a blue − terminal. Current leaves at + and must come back at −, so both have to be connected.
+Everything electric has a red + and a blue − terminal. Current leaves at + and must come back at −, so both have to be connected. If the terminals face the wrong way, turn the block with Create's Wrench: [[Placing and Turning]].
 
 ## Wires
 
@@ -59,7 +59,7 @@ The **Rectifier** turns AC into DC. It gives the peak of the wave less 1.4 V, so
 | Workshop | 44 to 52 V DC | 250,000 FE | 2×2, 2 layers | about 40 V AC at the Rectifier |
 | Industrial | 220 to 260 V DC | 1,000,000 FE | 3×3, 8 layers | about 190 V AC at the Rectifier |
 
-Batteries of one kind join when they stand together. A single column does not; height needs at least a 2×2 base. Click any block of the battery with a wire.
+Batteries of one kind join when they stand together. A single column does not; height needs at least a 2×2 base. Click any block of the battery with a wire. Create's Wrench turns its terminals to any of the four sides.
 
 ## Transformers
 

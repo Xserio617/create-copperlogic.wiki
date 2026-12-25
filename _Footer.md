@@ -1,1 +1,1 @@
-[Download](https://github.com/Xserio617/create-copperlogic/releases/latest) · [Source](https://github.com/Xserio617/create-copperlogic) · [Report a problem](https://github.com/Xserio617/create-copperlogic/issues) · An unofficial addon for Create
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-copperlogic) · [GitHub download](https://github.com/Xserio617/create-copperlogic/releases/latest) · [Source](https://github.com/Xserio617/create-copperlogic) · [Report a problem](https://github.com/Xserio617/create-copperlogic/issues) · An unofficial addon for Create

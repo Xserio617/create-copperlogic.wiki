@@ -2,7 +2,7 @@
 
 1. Install [NeoForge](https://neoforged.net/) `21.1.x` for Minecraft `1.21.1`.
 2. Put [Create](https://modrinth.com/mod/create) `6.0.9` or newer into your `mods` folder.
-3. Add the `create_circuit` jar from the [latest release](https://github.com/Xserio617/create-copperlogic/releases/latest).
+3. Add the `create_circuit` jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-copperlogic) or the [latest release](https://github.com/Xserio617/create-copperlogic/releases/latest).
 
 On a server, the server and every player need the same version of Copperlogic.
 

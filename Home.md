@@ -2,7 +2,7 @@
 
 Copperlogic is an addon for [Create](https://modrinth.com/mod/create). You draw a circuit board, make it with Create machines and let it run your factory. The first board can be a single sentence, the last one an 8-bit computer you built from gates.
 
-**Minecraft 1.21.1 · NeoForge · Create 6.0.9 or newer** · [Download](https://github.com/Xserio617/create-copperlogic/releases/latest) · [Report a problem](https://github.com/Xserio617/create-copperlogic/issues)
+**Minecraft 1.21.1 · NeoForge · Create 6.0.9 or newer** · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-copperlogic) · [GitHub download](https://github.com/Xserio617/create-copperlogic/releases/latest) · [Report a problem](https://github.com/Xserio617/create-copperlogic/issues)
 
 ![Boards, a rack, a screen, a keyboard and the Engineer's Table](https://raw.githubusercontent.com/Xserio617/create-copperlogic/main/docs/images/computer.jpg)
 

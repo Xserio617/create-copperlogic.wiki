@@ -6,7 +6,9 @@ It holds up to 8 finished boards that share 200,000 FE of storage and one bus. R
 
 ## Ribbon Cable
 
-It joins racks, boards, screens, keyboards and Interface Modules, up to 1,024 blocks. It carries 16 channels, numbered 0 to 15, with 8 bits each. **Bus Channel In** and **Bus Channel Out** read and write them. When several boards write to one channel, their values are combined with OR.
+It lies flat on floors, walls and ceilings and joins racks, boards, screens, keyboards and Interface Modules, up to 1,024 blocks. It carries 16 channels, numbered 0 to 15, with 8 bits each. **Bus Channel In** and **Bus Channel Out** read and write them. When several boards write to one channel, their values are combined with OR.
+
+Boards can also send each other messages and whole programs over the cable: [[Talking Boards]].
 
 ## Screens
 
@@ -25,4 +27,4 @@ Right-click the Keyboard block and type. The **Keyboard Receiver** part gives th
 
 ## Interface Module
 
-Point it at a distant chest, tank, motor or Speed Controller and right-click it to choose what it does and on which channel. It can read everything a Machine Sensor reads, and also pass redstone in and out or set a speed.
+Point it at a distant chest, tank, motor or Speed Controller and right-click it to choose what it does and on which channel. It can read everything a Machine Sensor reads, and also pass redstone in and out or set a speed or a Rheostat.

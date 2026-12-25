@@ -26,6 +26,11 @@ The **8-bit Microcontroller** has 8 registers (`r0` to `r7`), 256 bytes of RAM, 
 | `jz`, `jnz`, `jc`, `jnc` | Jump on Z=1, Z=0, C=1, C=0. `je`, `jne`, `jb` and `jae` are the same jumps. |
 | `call`, `ret` | Call a subroutine and come back |
 | `wait n` | Sleep n ticks |
+| `send 3, r` | Send r as a message on channel 3 |
+| `recv r, 3`, `mail r, 3` | Take the oldest message, count how many wait |
+| `goal n, r` | Set one byte of the place to go to: 0, 1 are x, 2, 3 are y, 4, 5 are z, the low byte first |
+| `nav r, n` | 0 distance, 1 left, 2 right, 3 above, 4 below, 5 heading, 6 to 11 the place of the board |
+| `pact r` | Switch the electric blocks next to the board, or move a Rheostat to r |
 | `rnd`, `nop`, `hlt` | Random byte, do nothing, halt |
 
 Also understood: `.const NAME value`, `label: .data "TEXT", 10, 0`, `0xFF`, `0b1010`, `'A'` and comments after `;`.

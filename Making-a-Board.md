@@ -1,4 +1,4 @@
-![Engineer's Table, press and acid basin in a row](https://raw.githubusercontent.com/Xserio617/create-copperlogic/main/docs/images/workshop.jpg)
+![The Engineer's Table with boards, a rack and a screen](https://raw.githubusercontent.com/Xserio617/create-copperlogic/main/docs/images/computer.jpg)
 
 | Step | How | Result |
 |---|---|---|

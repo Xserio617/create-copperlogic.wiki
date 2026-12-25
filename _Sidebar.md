@@ -15,6 +15,7 @@
 - [[Volts and Amps]]
 - [[Custom Chips]]
 - [[Racks and Screens]]
+- [[Talking Boards]]
 - [[Powering Boards]]
 
 **Programming**
@@ -22,6 +23,7 @@
 - [[Wrench Language]]
 - [[Processor and Assembly]]
 - [[From Gates to a CPU]]
+- [[Trains and Airships]]
 
 **Electricity**
 
@@ -32,6 +34,8 @@
 **Reference**
 
 - [[Recipes]]
+- [[Materials]]
+- [[Building Blocks]]
 - [[Other Mods]]
 - [[Server Settings]]
 - [[Troubleshooting]]

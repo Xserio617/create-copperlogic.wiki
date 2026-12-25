@@ -33,7 +33,7 @@ A **Threshold** or **Hysteresis** part turns the number into on and off.
 
 ## Setting a speed
 
-Put the board next to a Create **Rotation Speed Controller** and use the **Speed Controller Out** part. `RPM` sets the speed from 0 to 255, `REV` changes the direction. The ready board **Speed Dial** does exactly this.
+Put the board next to a Create **Rotation Speed Controller** and use the **Speed Controller Out** part. `RPM` sets the speed from 0 to 255, `REV` changes the direction. The ready board **Speed Dial** does exactly this. On a train the same part sets the speed of the train: [[Trains and Airships]].
 
 ## Redstone Links
 

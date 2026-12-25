@@ -48,9 +48,9 @@ Voltage of the Workshop Generator without load:
 |---|---|
 | AC only | Transformer |
 | DC only | Batteries, Electric Motor |
-| Both | Bulb, Resistor, Electromagnet, Power Socket, switches, meters, electric machines |
+| Both | Bulb, Resistor, Rheostat, Electromagnet, Power Socket, switches, meters, electric machines |
 
-The **Rectifier** turns AC into DC. It gives the peak of the wave less 1.4 V, so 40 V AC become 55 V DC.
+The **Rectifier** turns AC into DC. It gives the peak of the wave less 1.4 V, so 40 V AC become 55 V DC. You can also build one yourself from four Diodes and a Capacitor: [[Measuring]].
 
 ## Batteries
 
@@ -60,6 +60,18 @@ The **Rectifier** turns AC into DC. It gives the peak of the wave less 1.4 V, so
 | Industrial | 220 to 260 V DC | 1,000,000 FE | 3×3, 8 layers | about 190 V AC at the Rectifier |
 
 Batteries of one kind join when they stand together. A single column does not; height needs at least a 2×2 base. Click any block of the battery with a wire. Create's Wrench turns its terminals to any of the four sides.
+
+The **Creative Battery** never runs out. It is only in the creative inventory.
+
+## Bulbs
+
+| Bulb | Light from | Burns out above | Light level |
+|---|---|---|---|
+| Round Bulb | 12 V | 60 V | 11 |
+| Workshop Bulb | 24 V | 80 V | 15 |
+| Twister Bulb | 40 V | 300 V | 15 |
+
+The Round Bulb and the Workshop Bulb are made for 48 V, so for a Workshop Battery. The Twister Bulb is made for 240 V and hangs straight on an Industrial Battery.
 
 ## Transformers
 
@@ -85,4 +97,4 @@ The **Power Socket** joins wires and FE. Against a rack, a board or a machine of
 
 Small blocks and wires stand 300 V. Above that they spark and burn, and from 900 V on they explode. Hang a Transformer first, and a Fuse Box set to 300 V behind a Utility Generator. Servers can turn this off: [[Server Settings]].
 
-Next: [[Electric Machines]] · [[Measuring]]
+Next: [[Electric Machines]] · [[Measuring]] · [[Materials]]

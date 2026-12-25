@@ -41,6 +41,8 @@ It is among the examples as **Tank Program**.
 | `list a 8` | Room for 8 values, `a[0]` to `a[7]` |
 | `table t = 5, 7, "HI"` | Fixed values, read as `t[0]`. Needs no memory. |
 | `power on`, `power off` | Switch the electric blocks next to the board |
+| `send 3, x` | Send x to the other boards on channel 3: [[Talking Boards]] |
+| `go 120, 80, -300` | Set a place in the world to go to: [[Trains and Airships]] |
 | `stop` | End the program |
 
 ## Values
@@ -49,6 +51,9 @@ It is among the examples as **Tank Program**.
 |---|---|
 | `input 0`, `input 1` | What arrives at IN0 or IN1 |
 | `key` | The key pressed right now, or 0. Keyboard `K` goes to IN0, `STB` to IN1. |
+| `receive(3)` | The oldest number that arrived on channel 3, or 0 |
+| `waiting(3)` | How many numbers wait on channel 3 |
+| `distance`, `left`, `right`, `above`, `below`, `heading` | The way to the place set with `go` |
 | `random` | Any number from 0 to 255 |
 | `volts`, `battery`, `watts` | Voltage and charge in percent next to the board. `watts` counts in steps of 4. |
 | `+ - * / mod` | Calculate. `mod` is the rest of a division. |

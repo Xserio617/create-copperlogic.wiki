@@ -1,4 +1,4 @@
-All 87 parts of the editor. A number in brackets is the width of a pin in bits; all others carry 1 bit. The cost decides which [kit](Making-a-Board#which-kit) and how much [energy](Powering-Boards) a board needs.
+All 91 parts of the editor. A number in brackets is the width of a pin in bits; all others carry 1 bit. The cost decides which [kit](Making-a-Board#which-kit) and how much [energy](Powering-Boards) a board needs.
 
 ## Logic gates
 
@@ -117,10 +117,21 @@ All 87 parts of the editor. A number in brackets is the width of a pin in bits; 
 | **Wireless Link Out** | A | – | 6 | Transmits digital Create Redstone Link signals on a 2-item frequency. |
 | **Analog Wireless Out** | A (4) | – | 6 | Transmits 4-bit Create Redstone Link strength (0-15). |
 | **Machine Sensor** | – | Y (8) | 8 | Reads items, fluid, energy, speed, stress or light from a neighbour. |
-| **Speed Controller Out** | RPM (8), REV | – | 8 | Sets RPM and direction on a neighbouring Create Speed Controller. |
+| **Speed Controller Out** | RPM (8), REV | – | 8 | Sets RPM and direction on a neighbouring Create Speed Controller, or on the train it rides on. |
 | **Bus Channel In** | – | Y (8) | 4 | Reads an 8-bit value from a shared rack/cable bus channel (0-15). |
 | **Bus Channel Out** | A (8) | – | 4 | Writes an 8-bit value to a shared rack/cable bus channel (0-15). |
 | **External Data In** | – | Y (8) | 4 | Receives 8-bit data written by external mod peripherals. |
+
+## Board to board
+
+They need the same Ribbon Cable or Circuit Rack: [[Talking Boards]].
+
+| Part | In | Out | Cost | What it does |
+|---|---|---|---|---|
+| **Send Message** | A (8), SEND | – | 6 | Sends A to the other boards on the Ribbon Cable. No message gets lost. |
+| **Receive Message** | – | Y (8), STB | 6 | Takes the messages of a channel one after the other. |
+| **Send Program** | SEND | – | 10 | Sends the program of this board's processor to other boards. |
+| **Receive Program** | – | OK | 10 | Loads a program from the cable into this board's processor. |
 
 ## Computer
 

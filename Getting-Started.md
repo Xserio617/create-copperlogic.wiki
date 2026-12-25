@@ -11,7 +11,7 @@ On a server, the server and every player need the same version of Copperlogic.
 Most things are made with Create machines, not at the crafting table. For a first board you want:
 
 - a **Basin** with a **Mechanical Press** above it, and one with a **Mechanical Mixer**. Leave one block of space between the machine and the Basin.
-- a **Blaze Burner** to heat the Basin for Etching Acid
+- a **Blaze Burner** to heat the Basin for Etching Acid. Later the [Electric Heater](Electric-Machines) does it too.
 - an **Engineer's Table**: press 3 copper sheets and 4 planks in a Basin
 - **Transfer Paper**, a **Copper Clad Plate**, **Etching Acid**, a **Basic Component Kit** and the hand tools
 

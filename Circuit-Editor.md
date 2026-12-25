@@ -1,8 +1,29 @@
 The editor opens when you choose **Draw a circuit** at the Engineer's Table. Trying things costs nothing; only printing uses Transfer Paper.
 
-## Tools and keys
+![The circuit editor](https://raw.githubusercontent.com/Xserio617/create-copperlogic/main/docs/images/editor.jpg)
+
+## What you see
+
+The parts on the left are sorted into **Input**, **Logic**, **Output** and **All**. Click a part, then the board. Drag from pin to pin to join them; the editor finds the way by itself. **File** holds New, Open, Save, Import and Export, **Pause** stops the running circuit.
+
+**Advanced** shows the rest: the drawing tools, the copper layers, **Step**, **Reset** and **Fit**. A step moves the clocks on by half a cycle.
+
+## Keys
 
 | Key | What it does |
+|---|---|
+| R | Turn the selected parts |
+| F | Fit the board to the window |
+| F1 | Open the page of the part under the mouse |
+| Delete | Delete the selection or the wire |
+| Ctrl+Z, Ctrl+Y | Undo, redo |
+| Ctrl+A, C, X, V | Select all, copy, cut, paste |
+| Ctrl+S | Save |
+| Esc | Put away what is in your hand, then close |
+
+These work only while **Advanced** is on:
+
+| Key | Tool |
 |---|---|
 | 1 | Select: move parts, click switches and dials |
 | 2 or W | Wire: finds a way between two points by itself |
@@ -10,15 +31,8 @@ The editor opens when you choose **Draw a circuit** at the Engineer's Table. Try
 | 4 | Via: join the two copper layers |
 | 5 or E | Erase |
 | L | Change between the top and bottom copper layer |
-| R | Turn the selected parts |
-| F | Fit the board to the window |
-| F1 | Open the page of the part under the mouse |
-| Delete | Delete the selection |
-| Ctrl+Z, Ctrl+Y | Undo, redo |
-| Ctrl+A, C, X, V | Select all, copy, cut, paste |
-| Ctrl+S | Save |
 
-**Pause**, **Step** and **Reset** control the running circuit. A step moves the clocks on by half a cycle.
+Shift and click adds a part to the selection. Drag on free space to select with a box, drag with the right button to move the view, and zoom with the wheel.
 
 ## Wires
 

@@ -5,6 +5,7 @@ Only Create is required. The rest works when it is installed.
 | Create | Redstone Links, Display Links, Rotation Speed Controllers, stress and speed, Deployers, goggles |
 | Mods with FE, items or fluids | Sensors read their blocks. Boards and racks take their FE, and the Power Socket joins it with wires. |
 | TFMG, Power Grid | The VOLTAGE mode of the sensor reads their networks |
+| Create: Aeronautics | Boards steer airships: [[Trains and Airships]] |
 | CC: Tweaked | Boards and racks are peripherals |
 | Create: Better Computer | Its wireless modules talk to boards over Redstone Links |
 
